@@ -1,0 +1,25 @@
+# Environments
+.env
+.venv/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Outputs
+output/
+logs/
+*.csv
+!test_data.csv
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# IDE
+.vscode/
+.idea/
+.gemini/
+.system_generated/
