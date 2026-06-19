@@ -6,12 +6,6 @@ ENV/
 env.bak/
 venv.bak/
 
-# Outputs
-output/
-logs/
-*.csv
-!test_data.csv
-
 # Python
 __pycache__/
 *.py[cod]
